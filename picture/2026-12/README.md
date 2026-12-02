@@ -1,8 +1,8 @@
 ## Bing Wallpaper (2026-12)
-![](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&w=1000)Today: [帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg)
+![](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&w=1000)Today: [瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg)
 |      |      |      |
 | :----: | :----: | :----: |
-|![](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) 2026-12-01 [download 4k](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg)|
+|![](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) 2026-12-02 [download 4k](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg)|![](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) 2026-12-01 [download 4k](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg)|
 ### 历史归档：
 [2026-12](/picture/2026-12/) |[2026-11](/picture/2026-11/) |[2026-10](/picture/2026-10/) |[2026-09](/picture/2026-09/) |[2026-08](/picture/2026-08/) |[2026-07](/picture/2026-07/) |[2026-06](/picture/2026-06/) |[2026-05](/picture/2026-05/) |
 [2026-04](/picture/2026-04/) |[2026-03](/picture/2026-03/) |[2026-02](/picture/2026-02/) |[2026-01](/picture/2026-01/) |[2025-12](/picture/2025-12/) |[2025-11](/picture/2025-11/) |[2025-10](/picture/2025-10/) |[2025-09](/picture/2025-09/) |
